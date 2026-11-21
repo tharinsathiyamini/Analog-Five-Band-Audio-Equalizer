@@ -31,15 +31,8 @@ This project implements a high-fidelity (hi-fi) analog equalizer that partitions
 
 ## Frequency Bands & Filter Design
 
-The fourth-order stagger-tuned Butterworth filter parameters were computed analytically in Python (`calculations/band_pass_filters.ipynb`) using `NumPy` and `SciPy`, following the MFB design methodology from *Op Amps for Everyone* (Texas Instruments). Those theoretical values were adjusted during simulations and breadboard testing to match practical circumstances.
+The fourth-order stagger-tuned Butterworth filter parameters and resistor and capacitor values were computed analytically in Python (`calculations/band_pass_filters.ipynb`) using `NumPy` and `SciPy`, following the MFB design methodology from *Op Amps for Everyone* (Texas Instruments). Those theoretical values were adjusted during simulations and breadboard testing to match practical circumstances.
 
-| Band | Frequency Range | Center Freq. $f_m$ | Stage 1 $f_{m1}$ | Stage 2 $f_{m2}$ | Stage $Q_i$ | $C_1$ / $C_2$ |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Band 1 (Bass)** | $20\text{ Hz}$ – $300\text{ Hz}$ | $77.46\text{ Hz}$ | $21.25\text{ Hz}$ | $282.39\text{ Hz}$ | $0.7668$ | $470\text{ nF}$ / $100\text{ nF}$ |
-| **Band 2 (Low-Mid)** | $300\text{ Hz}$ – $1\text{ kHz}$ | $547.72\text{ Hz}$ | $340.27\text{ Hz}$ | $881.65\text{ Hz}$ | $1.2343$ | $15\text{ nF}$ / $10\text{ nF}$ |
-| **Band 3 (Midrange)** | $1\text{ kHz}$ – $4\text{ kHz}$ | $2000.00\text{ Hz}$ | $1136.51\text{ Hz}$ | $3519.55\text{ Hz}$ | $1.0975$ | $4.7\text{ nF}$ / $2.2\text{ nF}$ |
-| **Band 4 (High-Mid)** | $4\text{ kHz}$ – $10\text{ kHz}$ | $6324.56\text{ Hz}$ | $8944.30\text{ Hz}$ | $4472.12\text{ Hz}$ | $1.5812$ | $1.0\text{ nF}$ / $1.5\text{ nF}$ |
-| **Band 5 (Treble)** | $10\text{ kHz}$ – $20\text{ kHz}$ | $14142.14\text{ Hz}$ | $18248.02\text{ Hz}$ | $10960.09\text{ Hz}$ | $2.0653$ | $1.0\text{ nF}$ / $1.0\text{ nF}$ |
 
 ---
 
