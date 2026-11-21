@@ -2,8 +2,8 @@
 
 An analog **Five-Band Audio Equalizer** with real-time logarithmic LED level indicators, designed and implemented by **Team SincWave** for the module **EN 2091: Laboratory Practice and Projects** at the Department of Electronic & Telecommunication Engineering, University of Moratuwa, Sri Lanka.
 
-![Final Product Front](images/final_product_front.jpeg)
-![Final Product Back](images/final_product_back.jpg)
+![Final Product Front](Images/final_product_front.jpeg)
+![Final Product Back](Images/final_product_back.jpg)
 
 
 ---
@@ -25,7 +25,7 @@ This project implements a high-fidelity (hi-fi) analog equalizer that partitions
 
 ## System Architecture
 
-![System Architecture Block Diagram](images/system_architecture.png)
+![System Architecture Block Diagram](Images/system_architecture.png)
 
 ---
 
@@ -64,7 +64,7 @@ The fourth-order stagger-tuned Butterworth filter parameters were computed analy
 
 | Filters & Amplifiers PCB | LED Display PCB | Enclosure Assembly |
 | :---: | :---: | :---: |
-| ![Filters PCB](images/pcb_filters_2d.png) | ![LED PCB](images/pcb_led_2d.png) | ![Enclosure](images/enclosure_exploded_view.png) |
+| ![Filters PCB](Images/pcb_filters_2d.png) | ![LED PCB](Images/pcb_led_2d.png) | ![Enclosure](Images/enclosure_exploded_view.png) |
 
 ---
 
@@ -74,7 +74,7 @@ The fourth-order stagger-tuned Butterworth filter parameters were computed analy
 2. **Breadboard Prototyping:** Verified individual filter responses and LED driver scaling using function generators and oscilloscopes.
 3. **PCB Verification:** Tested the assembled PCBs, potentiometer controls, and LED bar graphs with live audio signals prior to final enclosure assembly.
 
-![PCB Hardware Testing](images/pcb_testing.jpg)
+![PCB Hardware Testing](Images/pcb_testing.jpg)
 
 ---
 
