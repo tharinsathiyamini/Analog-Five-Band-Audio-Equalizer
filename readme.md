@@ -64,7 +64,7 @@ The fourth-order stagger-tuned Butterworth filter parameters were computed analy
 
 | Filters & Amplifiers PCB | LED Display PCB | Enclosure Assembly |
 | :---: | :---: | :---: |
-| ![Filters PCB](Images/pcb_filters_2d.png) | ![LED PCB](Images/pcb_led_2d.png) | ![Enclosure](Images/enclosure_exploded_view.png) |
+| ![Filters PCB](Images/pcb_filters_2d.jpeg) | ![LED PCB](Images/pcb_led_2d.jpeg) | ![Enclosure](Images/enclosure_exploded_view.png) |
 
 ---
 
