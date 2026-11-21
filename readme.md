@@ -31,7 +31,7 @@ This project implements a high-fidelity (hi-fi) analog equalizer that partitions
 
 ## Frequency Bands & Filter Design
 
-The fourth-order stagger-tuned Butterworth filter parameters and resistor and capacitor values were computed analytically in Python (`calculations/band_pass_filters.ipynb`) using `NumPy` and `SciPy`, following the MFB design methodology from *Op Amps for Everyone* (Texas Instruments). Those theoretical values were adjusted during simulations and breadboard testing to match practical circumstances.
+The fourth-order stagger-tuned Butterworth filter parameters and resistor and capacitor values were computed analytically in Python (`Calculations/band_pass_filters.ipynb`) using `NumPy` and `SciPy`, following the MFB design methodology from *Op Amps for Everyone* (Texas Instruments). Those theoretical values were adjusted during simulations and breadboard testing to match practical circumstances.
 
 
 ---
