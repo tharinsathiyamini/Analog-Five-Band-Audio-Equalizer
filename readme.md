@@ -2,7 +2,9 @@
 
 An analog **Five-Band Audio Equalizer** with real-time logarithmic LED level indicators, designed and implemented by **Team SincWave** for the module **EN 2091: Laboratory Practice and Projects** at the Department of Electronic & Telecommunication Engineering, University of Moratuwa, Sri Lanka.
 
-![Final Product](images/final_product.jpg)
+![Final Product Front](images/final_product_front.jpeg)
+![Final Product Back](images/final_product_back.jpg)
+
 
 ---
 
@@ -23,21 +25,13 @@ This project implements a high-fidelity (hi-fi) analog equalizer that partitions
 
 ## System Architecture
 
-```text
-3.5 mm Input ──► Input Pre-Amp ──┬──► Band 1 BPF (20 Hz–300 Hz)    ──► Gain Adj ──┬──► Variable Scaling Adder ──► Output Buffer ──► 3.5 mm Output
-                                 ├──► Band 2 BPF (300 Hz–1 kHz)    ──► Gain Adj ──┤               │
-                                 ├──► Band 3 BPF (1 kHz–4 kHz)     ──► Gain Adj ──┤               ▼
-                                 ├──► Band 4 BPF (4 kHz–10 kHz)    ──► Gain Adj ──┤      6-Channel LM3915N-1
-                                 └──► Band 5 BPF (10 kHz–20 kHz)   ──► Gain Adj ──┴──►   LED Bar Graph Display
-```
-
-![System Architecture Block Diagram](images/system_block_diagram.png)
+![System Architecture Block Diagram](images/system_architecture.png)
 
 ---
 
 ## Frequency Bands & Filter Design
 
-The fourth-order stagger-tuned Butterworth filter parameters were computed analytically in Python (`calculations/band_pass_filters.ipynb`) using `NumPy` and `SciPy`, following the MFB design methodology from *Op Amps for Everyone* (Texas Instruments).
+The fourth-order stagger-tuned Butterworth filter parameters were computed analytically in Python (`calculations/band_pass_filters.ipynb`) using `NumPy` and `SciPy`, following the MFB design methodology from *Op Amps for Everyone* (Texas Instruments). Those theoretical values were adjusted during simulations and breadboard testing to match practical circumstances.
 
 | Band | Frequency Range | Center Freq. $f_m$ | Stage 1 $f_{m1}$ | Stage 2 $f_{m2}$ | Stage $Q_i$ | $C_1$ / $C_2$ |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -70,7 +64,7 @@ The fourth-order stagger-tuned Butterworth filter parameters were computed analy
 
 | Filters & Amplifiers PCB | LED Display PCB | Enclosure Assembly |
 | :---: | :---: | :---: |
-| ![Filters PCB](images/pcb_filters_2d.png) | ![LED PCB](images/pcb_led_2d.png) | ![Enclosure](images/enclosure_front.png) |
+| ![Filters PCB](images/pcb_filters_2d.png) | ![LED PCB](images/pcb_led_2d.png) | ![Enclosure](images/enclosure_exploded_view.png) |
 
 ---
 
@@ -80,7 +74,7 @@ The fourth-order stagger-tuned Butterworth filter parameters were computed analy
 2. **Breadboard Prototyping:** Verified individual filter responses and LED driver scaling using function generators and oscilloscopes.
 3. **PCB Verification:** Tested the assembled PCBs, potentiometer controls, and LED bar graphs with live audio signals prior to final enclosure assembly.
 
-![PCB Hardware Testing](images/pcb_testing.png)
+![PCB Hardware Testing](images/pcb_testing.jpg)
 
 ---
 
