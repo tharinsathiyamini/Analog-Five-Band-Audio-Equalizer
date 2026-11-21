@@ -25,7 +25,7 @@ This project implements a high-fidelity (hi-fi) analog equalizer that partitions
 
 ## System Architecture
 
-![System Architecture Block Diagram](Images/system_architecture.png)
+![System Architecture Block Diagram](Images/System_Architecture.png)
 
 ---
 
