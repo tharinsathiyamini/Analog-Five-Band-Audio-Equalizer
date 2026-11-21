@@ -1,0 +1,55 @@
+==========================================Altium Designer==========================================History/
+__Previews/
+Project Logs for */
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.LOG
+*.LDP
+*.DRR
+*.REP
+*.EXTREP
+*.APR
+*.APR_LIB
+*.nsx
+*.sdf
+*.simUncomment the line below if you do NOT want to track generated Gerbers/BOMsProject Outputs for */==========================================LTspice==========================================*.raw
+*.op.raw
+*.qraw
+*.fft
+*.net
+*.log==========================================SolidWorks==========================================~$*.sldprt
+~$.sldasm
+~$.slddrw
+~$*.SLDPRT
+~$.SLDASM
+~$.SLDDRW
+*.bak
+*.tmp
+swxJRNL.swj==========================================Jupyter Notebook & Python==========================================.ipynb_checkpoints/
+pycache/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/==========================================LaTeX (keeps .tex, .bib, and .pdf files)==========================================*.aux
+*.bbl
+*.blg
+*.bcf
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+*.xdv==========================================OS & Editor Files==========================================.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
