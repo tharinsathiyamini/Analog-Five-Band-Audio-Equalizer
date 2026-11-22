@@ -75,12 +75,12 @@ The fourth-order stagger-tuned Butterworth filter parameters and resistor and ca
 
 ```text
 five-band-audio-equalizer/
-├── calculations/        # Python Jupyter Notebook for 4th-order MFB filter calculations
-├── docs/                # Project report (LaTeX/PDF), presentation slides, datasheets
-├── enclosure/           # SolidWorks CAD files (.SLDPRT, .SLDASM) and 3D-print STL files
-├── images/              # Diagrams, PCB renders, simulation plots, and hardware photos
-├── pcb/                 # Altium schematics, PCB layouts, Gerber files, and BOM
-├── simulations/         # LTspice .asc schematics, NE5532.lib, and Bode plots
+├── Calculations/        # Python Jupyter Notebook for 4th-order MFB filter calculations
+├── Documents/                # Project report (LaTeX/PDF), presentation slides, datasheets
+├── Enclosure/           # SolidWorks CAD files (.SLDPRT, .SLDASM) and 3D-print STL files
+├── Images/              # Diagrams, PCB renders, simulation plots, and hardware photos
+├── PCB/                 # Altium schematics, PCB layouts, Gerber files, and BOM
+├── Simulations/         # LTspice .asc schematics, NE5532.lib, and Bode plots
 ├── .gitignore           # Excludes temporary Altium, LTspice, SolidWorks, Jupyter & LaTeX files
 └── README.md            # Project overview and documentation
 ```
